@@ -8,7 +8,7 @@ const CarouselNew = () => {
       <Carousel.Item>
       <img src={emriImazh} alt=""/>
         <Carousel.Caption>
-          <h3>First slide label</h3>
+          <p>First slide label</p>
           <p>Nulla vitae elit libero, a pharetra augue mollis interdum.</p>
         </Carousel.Caption>
       </Carousel.Item>
@@ -26,6 +26,7 @@ const CarouselNew = () => {
           <p>
             Praesent commodo cursus magna, vel scelerisque nisl consectetur.
           </p>
+          <p>Hello Carousel New</p>
         </Carousel.Caption>
       </Carousel.Item>
     </Carousel>
